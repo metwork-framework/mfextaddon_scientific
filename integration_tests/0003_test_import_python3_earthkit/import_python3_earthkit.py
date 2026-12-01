@@ -1,6 +1,6 @@
 import earthkit.transforms
 import earthkit.data
-import earthkit.geo
+#import earthkit.geo
 import earthkit.hydro
 import earthkit.meteo
 import earthkit.plots
