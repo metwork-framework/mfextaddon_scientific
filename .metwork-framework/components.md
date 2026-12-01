@@ -6,11 +6,10 @@
 | [affine](https://pypi.org/project/affine) | 3.0.1 | python3_scientific |
 | [aggdraw](https://github.com/pytroll/aggdraw) | 1.3.19 | python3_scientific |
 | [apng](https://github.com/eight04/pyAPNG) | 0.3.4 | python3_scientific |
-| [array_api_compat](https://data-apis.org/array-api-compat/) | 1.11.2 | python3_scientific |
+| [array-api-compat](https://data-apis.org/array-api-compat/) | 1.16.0 | python3_scientific |
 | [asciitree](http://github.com/mbr/asciitree) | 0.3.3 | python3_scientific |
 | [astropy-iers-data](https://pypi.org/project/astropy-iers-data) | 0.2025.4.14.0.37.22 | python3_scientific |
 | [astropy](https://www.astropy.org/) | 7.0.1 | python3_scientific |
-| [atlaslib-ecmwf](https://pypi.org/project/atlaslib-ecmwf) | 0.46.0.21 | python3_scientific |
 | [blinker](https://pypi.org/project/blinker) | 1.9.0 | python3_scientific |
 | [bokeh](https://bokeh.org) | 3.8.2 | python3_scientific |
 | [boltons](https://github.com/mahmoud/boltons) | 25.0.0 | python3_scientific |
@@ -42,20 +41,22 @@
 | [distributed](https://distributed.dask.org) | 2026.8.0 | python3_scientific |
 | [docstring_parser](https://github.com/rr-/docstring_parser) | 0.17.0 | python3_scientific |
 | [donfig](https://github.com/pytroll/donfig) | 0.8.1.post1 | python3_scientific |
-| [earthkit-data](https://github.com/ecmwf/earthkit-data/) | 1.2.4 | python3_scientific |
-| [earthkit-geo](https://github.com/ecmwf/earthkit-geo/) | 1.1.2 | python3_scientific |
+| [earthkit-data](https://github.com/ecmwf/earthkit-data/) | 1.3.1 | python3_scientific |
 | [earthkit-hydro](https://pypi.org/project/earthkit-hydro) | 1.4.0 | python3_scientific |
-| [earthkit-meteo](https://github.com/ecmwf/earthkit-meteo/) | 1.2.0 | python3_scientific |
+| [earthkit-meteo](https://github.com/ecmwf/earthkit-meteo/) | 1.3.0 | python3_scientific |
 | [earthkit-plots-default-styles](https://pypi.org/project/earthkit-plots-default-styles) | 0.1.3 | python3_scientific |
 | [earthkit-plots](https://github.com/ecmwf/earthkit-plots/) | 1.0.4 | python3_scientific |
 | [earthkit-regrid](https://github.com/ecmwf/earthkit-regrid/) | 0.5.1 | python3_scientific |
 | [earthkit-time](https://github.com/ecmwf/earthkit-time/) | 0.1.8 | python3_scientific |
 | [earthkit-transforms](https://pypi.org/project/earthkit-transforms) | 1.0.0 | python3_scientific |
-| [earthkit-utils](https://github.com/ecmwf/earthkit-utils/) | 1.0.2 | python3_scientific |
+| [earthkit-utils](https://github.com/ecmwf/earthkit-utils/) | 1.0.4 | python3_scientific |
 | [ecbuild](https://github.com/ecmwf/ecbuild) | 3.16.0 | scientific |
 | [eccodes](https://github.com/ecmwf/eccodes-python) | 2.50.1 | python3_scientific |
 | [eccodes](https://www.ecmwf.int/en/computing/software) | 2.50.1 | scientific |
+| [eccodeslib](https://pypi.org/project/eccodeslib) | 2.50.0.34 | python3_scientific |
+| [eckit](https://pypi.org/project/eckit) | 2.5.0.34 | python3_scientific |
 | [eckit](https://github.com/ecmwf/eckit) | 2.5.0 | scientific |
+| [eckitlib](https://pypi.org/project/eckitlib) | 2.5.0.34 | python3_scientific |
 | [ecmwf-api-client](https://github.com/ecmwf/ecmwf-api-client) | 1.6.5 | python3_scientific |
 | [ecmwf-opendata](https://github.com/ecmwf/ecmwf-opendata) | 0.3.19 | python3_scientific |
 | [esmf](http://www.earthsystemmodeling.org) | 8.9.1 | scientific |
@@ -112,8 +113,6 @@
 | [MetPy](https://github.com/Unidata/MetPy) | 1.7.1 | python3_scientific |
 | [metview](https://github.com/ecmwf/metview-python) | 1.16.3 | python3_scientific |
 | [Metview](https://www.ecmwf.int/en/computing/software) | 5.27.0 | scientific |
-| [mir-python](https://pypi.org/project/mir-python) | 1.29.0.21 | python3_scientific |
-| [mirlib](https://pypi.org/project/mirlib) | 1.29.0.21 | python3_scientific |
 | [multiprocess](https://github.com/uqfoundation/multiprocess) | 0.70.18 | python3_scientific |
 | [multiurl](https://github.com/ecmwf/multiurl) | 0.3.5 | python3_scientific |
 | [munch](https://github.com/Infinidat/munch) | 4.0.0 | python3_scientific |
@@ -136,7 +135,7 @@
 | [partd](http://github.com/dask/partd/) | 1.4.2 | python3_scientific |
 | [pathos](https://github.com/uqfoundation/pathos) | 0.3.4 | python3_scientific |
 | [patsy](https://github.com/pydata/patsy) | 1.0.1 | python3_scientific |
-| [pdbufr](https://github.com/ecmwf/pdbufr) | 0.12.2 | python3_scientific |
+| [pdbufr](https://github.com/ecmwf/pdbufr) | 0.16.0 | python3_scientific |
 | [Pint](https://github.com/hgrecco/pint) | 0.24.4 | python3_scientific |
 | [plotly](https://plotly.com/python/) | 6.0.1 | python3_scientific |
 | [pngquant](https://github.com/Brightcells/pngquant) | 3.0.3 | python3_scientific |
@@ -213,4 +212,4 @@
 | [zict](http://zict.readthedocs.io/en/latest/) | 3.0.0 | python3_scientific |
 | [zope.interface](https://github.com/zopefoundation/zope.interface) | 7.2 | python3_scientific |
 
-*(212 components)*
+*(211 components)*
