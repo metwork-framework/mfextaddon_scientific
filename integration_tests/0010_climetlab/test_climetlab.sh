@@ -1,6 +1,5 @@
 #!/bin/bash
 
-exit 0
 #Prevent 500 timeout errors
 cd $MFEXT_HOME/opt/python3_scientific/lib/python$PYTHON3_SHORT_VERSION/site-packages/multiurl
 cp -p http.py http.py.ori
