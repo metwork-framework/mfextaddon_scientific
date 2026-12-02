@@ -84,7 +84,7 @@ geopy==2.5.0
 graphviz==0.20.3
 greenlet==3.2.4
 h5netcdf==1.6.1
-h5py==3.13.0
+h5py==3.15.1
 hda==2.29
 HeapDict==1.0.1
 humanfriendly==10.0
