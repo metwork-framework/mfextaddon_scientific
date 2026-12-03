@@ -1,5 +1,11 @@
 # release_2.3 CHANGELOG
 
+## [Unreleased]
+
+### New Features
+
+- bump semver from 3.0.4 to 3.2.0 (fix high CVE-2026-140095)
+
 ## v2.3.12 (2026-10-31)
 
 ### New Features
