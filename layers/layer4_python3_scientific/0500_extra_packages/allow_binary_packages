@@ -19,3 +19,4 @@ mir-python
 atlaslib-ecmwf
 pygribjump
 gribjumplib
+opencv-contrib-python-headless
