@@ -119,7 +119,7 @@ numexpr==2.14.2
 numpngw==0.1.4
 objsize==0.8.0
 odclib==1.6.3.21
-opencv-contrib-python-headless==4.11.0.86
+opencv-contrib-python-headless==5.1.0.95
 openturns==1.27.post1
 palettable==3.3.3
 partd==1.4.2
