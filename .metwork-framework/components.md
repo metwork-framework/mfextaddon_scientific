@@ -139,7 +139,7 @@
 | [numpy](https://numpy.org) | 2.5.5 | python3_scientific |
 | [objsize](https://github.com/liran-funaro/objsize) | 0.8.0 | python3_scientific |
 | [odclib](https://pypi.org/project/odclib) | 1.6.3.21 | python3_scientific |
-| [opencv_contrib_python_headless](https://github.com/opencv/opencv-python) | 5.1.0.95 | python3_scientific |
+| [opencv-contrib-python-headless](https://github.com/opencv/opencv-python) | 5.1.0.95 | python3_scientific |
 | [openturns](http://www.openturns.org) | 1.27.post1 | python3_scientific |
 | [palettable](https://jiffyclub.github.io/palettable/) | 3.3.3 | python3_scientific |
 | [pandas](https://pandas.pydata.org) | 3.0.5 | python3_scientific |
