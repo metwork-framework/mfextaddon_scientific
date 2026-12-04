@@ -5,5 +5,9 @@
 ### New Features
 
 - bump PyWavelets from 1.8.0 to 1.10.0
+- bump adbc-driver-manager/postgresql to 1.13.0 (compat. Python 3.15)
+- bump semver from 3.0.4 to 3.2.0 (fix high CVE-2026-140095)
+- bump h5py from 3.13.0 to 3.15.1 (compat. tensorflow 2.22.0)
+- bump opencv-contrib-python-headless from 4.11.0.86 to 5.1.0.95
 
 
