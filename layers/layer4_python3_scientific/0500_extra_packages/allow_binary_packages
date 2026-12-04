@@ -12,7 +12,6 @@ odclib
 openturns
 orjson
 polars-runtime-32
-pyarrow
 meson
 mirlib
 mir-python
