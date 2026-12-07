@@ -114,6 +114,7 @@ nco==1.1.2
 netCDF4==1.7.2
 networkx==3.4.2
 numba==0.67.0
+numbagg==0.9.6
 numcodecs==0.15.1
 numexpr==2.14.2
 numpngw==0.1.4
@@ -191,7 +192,7 @@ trollsift==0.5.3
 tzdata==2025.2
 tzlocal==5.3.1
 windrose==1.9.2
-xclim==0.62.0
+xclim==1.0.1
 xsdba==0.7.0
 xxhash==3.5.0
 xyzservices==2025.4.0

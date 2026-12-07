@@ -107,6 +107,7 @@ nco = Nco()
 import netCDF4
 import networkx
 import numba
+import numbagg
 import numcodecs
 import numexpr
 import numpy
