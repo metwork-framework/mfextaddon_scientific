@@ -191,8 +191,13 @@ trollsift==0.5.3
 tzdata==2025.2
 tzlocal==5.3.1
 windrose==1.9.2
+<<<<<<< HEAD
 xclim==0.62.0
 xsdba==0.7.0
+=======
+xclim==1.0.1
+-e git+https://github.com/metwork-framework/xsdba.git@0.8.0.1#egg=xsdba
+>>>>>>> c3c7409 (feat: bump xsdba from 0.7.0 to 0.8.0 (with fix) (#1338))
 xxhash==3.5.0
 xyzservices==2025.4.0
 yamale==6.0.0

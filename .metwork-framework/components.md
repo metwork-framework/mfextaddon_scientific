@@ -217,8 +217,13 @@
 | [udunits](http://www.unidata.ucar.edu/software/udunits) | 2.2.28 | scientific |
 | [windrose](https://github.com/python-windrose/windrose) | 1.9.2 | python3_scientific |
 | [xarray](https://xarray.dev/) | 2026.7.0 | python3_scientific |
+<<<<<<< HEAD
 | [xclim](https://xclim.readthedocs.io/) | 0.62.0 | python3_scientific |
 | [xsdba](https://xsdba.readthedocs.io/) | 0.7.0 | python3_scientific |
+=======
+| [xclim](https://xclim.readthedocs.io/) | 1.0.1 | python3_scientific |
+| [xsdba](https://xsdba.readthedocs.io/) | 0.8.0.1 | python3_scientific |
+>>>>>>> c3c7409 (feat: bump xsdba from 0.7.0 to 0.8.0 (with fix) (#1338))
 | [xxhash](https://github.com/ifduyue/python-xxhash) | 3.5.0 | python3_scientific |
 | [xyzservices](https://github.com/geopandas/xyzservices) | 2025.4.0 | python3_scientific |
 | [yamale](https://github.com/23andMe/Yamale) | 6.0.0 | python3_scientific |
