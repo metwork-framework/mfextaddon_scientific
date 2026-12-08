@@ -9,5 +9,7 @@
 - bump semver from 3.0.4 to 3.2.0 (fix high CVE-2026-140095)
 - bump h5py from 3.13.0 to 3.15.1 (compat. tensorflow 2.22.0)
 - bump opencv-contrib-python-headless from 4.11.0.86 to 5.1.0.95
+- bump xclim from 0.62.0 to 1.0.1
+- bump xsdba from 0.7.0 to 0.8.0 (with fix) (#1338)
 
 
