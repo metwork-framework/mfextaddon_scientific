@@ -133,6 +133,7 @@
 | [netCDF4](https://pypi.org/project/netCDF4) | 1.7.2 | python3_scientific |
 | [networkx](https://networkx.org/) | 3.4.2 | python3_scientific |
 | [numba](https://numba.pydata.org) | 0.67.0 | python3_scientific |
+| [numbagg](https://github.com/numbagg/numbagg) | 0.9.6 | python3_scientific |
 | [numcodecs](https://github.com/zarr-developers/numcodecs) | 0.15.1 | python3_scientific |
 | [numexpr](https://github.com/pydata/numexpr) | 2.14.2 | python3_scientific |
 | [numpngw](https://github.com/WarrenWeckesser/numpngw) | 0.1.4 | python3_scientific |
@@ -217,13 +218,9 @@
 | [udunits](http://www.unidata.ucar.edu/software/udunits) | 2.2.28 | scientific |
 | [windrose](https://github.com/python-windrose/windrose) | 1.9.2 | python3_scientific |
 | [xarray](https://xarray.dev/) | 2026.7.0 | python3_scientific |
-<<<<<<< HEAD
-| [xclim](https://xclim.readthedocs.io/) | 0.62.0 | python3_scientific |
-| [xsdba](https://xsdba.readthedocs.io/) | 0.7.0 | python3_scientific |
-=======
+| [xclim](https://xclim.readthedocs.io/) | 1.0.1 | python3_scientific |
 | [xclim](https://xclim.readthedocs.io/) | 1.0.1 | python3_scientific |
 | [xsdba](https://xsdba.readthedocs.io/) | 0.8.0.1 | python3_scientific |
->>>>>>> c3c7409 (feat: bump xsdba from 0.7.0 to 0.8.0 (with fix) (#1338))
 | [xxhash](https://github.com/ifduyue/python-xxhash) | 3.5.0 | python3_scientific |
 | [xyzservices](https://github.com/geopandas/xyzservices) | 2025.4.0 | python3_scientific |
 | [yamale](https://github.com/23andMe/Yamale) | 6.0.0 | python3_scientific |
@@ -231,4 +228,4 @@
 | [zict](http://zict.readthedocs.io/en/latest/) | 3.0.0 | python3_scientific |
 | [zope.interface](https://github.com/zopefoundation/zope.interface) | 7.2 | python3_scientific |
 
-*(225 components)*
+*(226 components)*
