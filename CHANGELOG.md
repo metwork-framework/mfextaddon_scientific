@@ -14,5 +14,6 @@
 - bump xsdba from 0.7.0 to 0.8.0 (with fix) (#1338)
 - bump icclim from 7.1.10 to 7.3.7
 - bump floris from 4.6.6 to 4.7
+- bump GDAL from 3.13.3 to 3.13.4
 
 
