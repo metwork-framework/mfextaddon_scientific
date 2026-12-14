@@ -76,7 +76,7 @@ frozendict==2.4.7
 gast==0.6.0
 GDAL==3.13.4
 geoarrow_c==0.3.1
-geoarrow-pyarrow==0.2.0
+geoarrow-pyarrow==0.3.0
 geoarrow-types==0.3.0
 geographiclib==2.0
 geopandas==1.1.3

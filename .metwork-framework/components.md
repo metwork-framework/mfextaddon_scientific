@@ -86,7 +86,7 @@
 | [gast](https://github.com/serge-sans-paille/gast/) | 0.6.0 | python3_scientific |
 | [GDAL](http://www.gdal.org) | 3.13.4 | python3_scientific |
 | [geoarrow-c](https://geoarrow.org) | 0.3.1 | python3_scientific |
-| [geoarrow-pyarrow](https://geoarrow.org) | 0.2.0 | python3_scientific |
+| [geoarrow-pyarrow](https://geoarrow.org) | 0.3.0 | python3_scientific |
 | [geoarrow-types](https://geoarrow.org) | 0.3.0 | python3_scientific |
 | [geographiclib](https://geographiclib.sourceforge.io/Python/2.0) | 2.0 | python3_scientific |
 | [geopandas](https://pypi.org/project/geopandas) | 1.1.3 | python3_scientific |
