@@ -58,13 +58,11 @@ import fastparquet
 import ffmpy
 import findlibs
 import fiona
-import fire
 import flask
 import floris
 import folium
 import fontTools
 import formulaic
-import frozendict
 import gast
 import osgeo #gdal
 import osgeo_utils #gdal
@@ -78,7 +76,6 @@ import h5py
 import hda
 import heapdict
 import humanfriendly
-import humanize
 import icclim
 import imageio
 import interface_meta
@@ -111,7 +108,6 @@ import numbagg
 import numcodecs
 import numexpr
 import numpy
-import objsize
 import cv2 #opencv_contrib_python_headless
 import openturns
 import palettable
@@ -153,10 +149,8 @@ import pyrsistent
 import shapefile #pyshp
 import pystac
 import pysteps
-import pyvis
 import pywt #PyWaveLets
 import zmq #pyzmq
-import qubed
 import rasterio
 import referencing
 import regionmask
