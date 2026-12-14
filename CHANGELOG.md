@@ -15,5 +15,7 @@
 - bump icclim from 7.1.10 to 7.3.7
 - bump floris from 4.6.6 to 4.7
 - bump GDAL from 3.13.3 to 3.13.4
+- bump pyarrow from 23.0.1 to 26.0.1 (compat. Python 3.15)
+- bump geoarrow-pyarrow from 0.2.0 to 0.3.0
 
 
