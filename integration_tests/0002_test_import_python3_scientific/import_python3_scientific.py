@@ -4,7 +4,7 @@ import adjustText
 import affine
 import aggdraw
 import apng
-#import arcosparse
+import arcosparse
 import array_api_compat
 import asciitree
 import astropy
@@ -30,7 +30,7 @@ import cloudpickle
 import coloredlogs
 import configobj
 import contourpy
-#import copernicusmarine
+import copernicusmarine
 import cramjam
 import crc32c
 import cycler
@@ -38,7 +38,7 @@ import dask
 import dask.array
 import dask.bag
 import dask.bytes
-#import dask.dataframe (requires pyarrow)
+import dask.dataframe
 import dask.diagnostics
 import dask.distributed
 import dask.tests
@@ -79,7 +79,7 @@ import hda
 import heapdict
 import humanfriendly
 import humanize
-#import icclim
+import icclim
 import imageio
 import interface_meta
 import itsdangerous
@@ -107,6 +107,7 @@ nco = Nco()
 import netCDF4
 import networkx
 import numba
+import numbagg
 import numcodecs
 import numexpr
 import numpy
@@ -129,7 +130,7 @@ import pox
 import ppft
 from google import protobuf #protobuf
 import puremagic
-#import pyarrow
+import pyarrow
 import pycoast
 import pycurl
 import pydecorate
@@ -185,7 +186,7 @@ import trollsift
 import tzdata
 import tzlocal
 import xarray
-#import xclim
+import xclim
 import xsdba
 import xxhash
 import xyzservices

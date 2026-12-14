@@ -19,3 +19,4 @@ atlaslib-ecmwf
 pygribjump
 gribjumplib
 opencv-contrib-python-headless
+pyarrow
