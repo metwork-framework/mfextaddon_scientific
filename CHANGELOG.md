@@ -17,5 +17,8 @@
 - bump GDAL from 3.13.3 to 3.13.4
 - bump pyarrow from 23.0.1 to 26.0.1 (compat. Python 3.15)
 - bump geoarrow-pyarrow from 0.2.0 to 0.3.0
+- bump copernicusmarine from 2.4.1 to 2.5.2
+- remove fire, frozendict, humanize, objsize, pyvis and qubed (#1354)
+- bump numba to 0.68.1 and llvmlite to 0.50.0 (compat. Python 3.15)
 
 
