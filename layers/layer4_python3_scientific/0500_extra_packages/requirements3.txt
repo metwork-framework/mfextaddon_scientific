@@ -52,7 +52,7 @@ earthkit-regrid==0.5.1
 earthkit-time==0.1.8
 earthkit-transforms==1.0.0
 earthkit-utils==1.0.2
-eccodes==2.50.1
+eccodes==2.51.0
 eccodeslib==2.47.3.21
 eckit==2.1.0.21
 eckitlib==2.1.0.21
