@@ -197,6 +197,8 @@
 - bump copernicusmarine from 2.4.1 to 2.5.2 (backport #1352) (#1353)
 - remove fire, frozendict, humanize, objsize, pyvis and qubed (#1354)
 - bump numba to 0.68.1 and llvmlite to 0.50.0 (compat. Python 3.15)
+- bump eccodes and its binding python from 2.50.1 to 2.51.0
+- bump xsdba from 0.8.0.1 (fork of 0.8.0) to 0.9.0 (compat. scipy>=1.18)
 
 ### Bug Fixes
 
