@@ -131,7 +131,7 @@
 | [networkx](https://networkx.org/) | 3.4.2 | python3_scientific |
 | [numba](https://numba.pydata.org) | 0.68.1 | python3_scientific |
 | [numbagg](https://github.com/numbagg/numbagg) | 0.9.6 | python3_scientific |
-| [numcodecs](https://github.com/zarr-developers/numcodecs) | 0.15.1 | python3_scientific |
+| [numcodecs](https://github.com/zarr-developers/numcodecs) | 0.15.2 | python3_scientific |
 | [numexpr](https://github.com/pydata/numexpr) | 2.14.2 | python3_scientific |
 | [numpngw](https://github.com/WarrenWeckesser/numpngw) | 0.1.4 | python3_scientific |
 | [numpy](https://numpy.org) | 2.5.5 | python3_scientific |
