@@ -22,5 +22,6 @@
 - bump numba to 0.68.1 and llvmlite to 0.50.0 (compat. Python 3.15)
 - bump eccodes and its binding python from 2.50.1 to 2.51.0
 - bump xsdba from 0.8.0.1 (fork of 0.8.0) to 0.9.0 (compat. scipy>=1.18)
+- bump numcodecs from 0.15.1 to 0.15.2 (fix high CVE-2026-149205)
 
 
