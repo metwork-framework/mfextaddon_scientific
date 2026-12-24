@@ -113,17 +113,9 @@ munch==4.0.0
 narwhals==1.37.0
 nco==1.1.2
 netCDF4==1.7.2
-<<<<<<< HEAD
 numba==0.61.2
-numcodecs==0.15.1
-numexpr==2.10.2
-=======
-networkx==3.4.2
-numba==0.68.1
-numbagg==0.9.6
 numcodecs==0.15.2
-numexpr==2.14.2
->>>>>>> 33807fb (feat: bump numcodecs from 0.15.1 to 0.15.2 (fix high CVE-2026-149205))
+numexpr==2.10.2
 numpngw==0.1.4
 odclib==1.6.0
 opencv-contrib-python-headless==4.11.0.86
