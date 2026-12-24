@@ -5,12 +5,12 @@ export NAME=Magics
 export VERSION=4.17.1
 export EXTENSION=tar.gz
 export CHECKTYPE=MD5
-export CHECKSUM=4166ea1561db78d3fa39838b72112e49
-export EXPLICIT_NAME=$(NAME)-$(VERSION)-Source
+export CHECKSUM=e7dfd0d58ed57a9c7d90fde9d1303434
 export SCIENTIFIC_ROOT=$(PREFIX)/../scientific_core
 #Python (Jinja2) is required for build, even if we don t build python api
 export PYTHONPATH=$(PREFIX)/../python3/lib/python$(PYTHON3_SHORT_VERSION)/site-packages:$(PREFIX)/../python3_core/lib/python$(PYTHON3_SHORT_VERSION)/site-packages
 export PYTHON=$(PREFIX)/../python3_core/bin/python
+export EXPLICIT_NAME=magics-$(VERSION)
 DESCRIPTION=\
 Magics is the latest generation of the ECMWF's meteorological plotting software.
 WEBSITE=https://www.ecmwf.int/en/computing/software
