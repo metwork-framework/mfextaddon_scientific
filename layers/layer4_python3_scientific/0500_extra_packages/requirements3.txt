@@ -190,6 +190,6 @@ xsdba==0.9.0
 xxhash==3.5.0
 xyzservices==2025.4.0
 yamale==6.0.0
-zarr==2.18.7
+zarr==3.0.10
 zict==3.0.0
 zope.interface==7.2
