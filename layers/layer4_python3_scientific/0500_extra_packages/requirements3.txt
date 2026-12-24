@@ -111,7 +111,7 @@ netCDF4==1.7.2
 networkx==3.4.2
 numba==0.68.1
 numbagg==0.9.6
-numcodecs==0.15.1
+numcodecs==0.15.2
 numexpr==2.14.2
 numpngw==0.1.4
 odclib==1.6.3.21
@@ -190,6 +190,6 @@ xsdba==0.9.0
 xxhash==3.5.0
 xyzservices==2025.4.0
 yamale==6.0.0
-zarr==2.18.7
+zarr==3.0.10
 zict==3.0.0
 zope.interface==7.2

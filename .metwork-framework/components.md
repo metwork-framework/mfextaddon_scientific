@@ -131,7 +131,7 @@
 | [networkx](https://networkx.org/) | 3.4.2 | python3_scientific |
 | [numba](https://numba.pydata.org) | 0.68.1 | python3_scientific |
 | [numbagg](https://github.com/numbagg/numbagg) | 0.9.6 | python3_scientific |
-| [numcodecs](https://github.com/zarr-developers/numcodecs) | 0.15.1 | python3_scientific |
+| [numcodecs](https://github.com/zarr-developers/numcodecs) | 0.15.2 | python3_scientific |
 | [numexpr](https://github.com/pydata/numexpr) | 2.14.2 | python3_scientific |
 | [numpngw](https://github.com/WarrenWeckesser/numpngw) | 0.1.4 | python3_scientific |
 | [numpy](https://numpy.org) | 2.5.5 | python3_scientific |
@@ -217,7 +217,7 @@
 | [xxhash](https://github.com/ifduyue/python-xxhash) | 3.5.0 | python3_scientific |
 | [xyzservices](https://github.com/geopandas/xyzservices) | 2025.4.0 | python3_scientific |
 | [yamale](https://github.com/23andMe/Yamale) | 6.0.0 | python3_scientific |
-| [zarr](https://github.com/zarr-developers/zarr-python) | 2.18.7 | python3_scientific |
+| [zarr](https://github.com/zarr-developers/zarr-python) | 3.0.10 | python3_scientific |
 | [zict](http://zict.readthedocs.io/en/latest/) | 3.0.0 | python3_scientific |
 | [zope.interface](https://github.com/zopefoundation/zope.interface) | 7.2 | python3_scientific |
 
