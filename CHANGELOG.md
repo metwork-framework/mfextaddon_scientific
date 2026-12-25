@@ -7,6 +7,7 @@
 - bump semver from 3.0.4 to 3.2.0 (fix high CVE-2026-140095)
 - bump docutils from 0.21.2 to 0.23.2 (fix high CVE-2026-144963)
 - bump docutils from 0.21.2 to 0.23.2 (fix high CVE-2026-144963) (#1362)
+- bump numcodecs from 0.15.1 to 0.15.2 (fix high CVE-2026-149205)
 
 ## v2.3.12 (2026-10-31)
 
