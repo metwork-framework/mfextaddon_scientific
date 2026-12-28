@@ -6,7 +6,7 @@ export VERSION=4.15.5
 export EXTENSION=tar.gz
 export CHECKTYPE=MD5
 export CHECKSUM=ba5d65adcf5e1f41745ff5ecafcd48da
-export EXPLICIT_NAME=$(NAME)-$(VERSION)-Source
+export EXPLICIT_NAME=magics-$(VERSION)
 export SCIENTIFIC_ROOT=$(PREFIX)/../scientific_core
 #Python (Jinja2) is required for build, even if we don t build python api
 export PYTHONPATH=$(PREFIX)/../python3/lib/python$(PYTHON3_SHORT_VERSION)/site-packages:$(PREFIX)/../python3_core/lib/python$(PYTHON3_SHORT_VERSION)/site-packages
