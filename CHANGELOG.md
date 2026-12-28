@@ -24,5 +24,6 @@
 - bump xsdba from 0.8.0.1 (fork of 0.8.0) to 0.9.0 (compat. scipy>=1.18)
 - bump numcodecs from 0.15.1 to 0.15.2 (fix high CVE-2026-149205)
 - bump zarr from 2.18.7 to 3.0.10
+- replace ImageMagick6 by ImageMagick7
 
 
