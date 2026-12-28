@@ -8,6 +8,7 @@
 - bump docutils from 0.21.2 to 0.23.2 (fix high CVE-2026-144963)
 - bump docutils from 0.21.2 to 0.23.2 (fix high CVE-2026-144963) (#1362)
 - bump numcodecs from 0.15.1 to 0.15.2 (fix high CVE-2026-149205)
+- bump ImageMagick6 from 6.9.13-40 to 6.9.13-64 (security fix)
 
 ## v2.3.12 (2026-10-31)
 
