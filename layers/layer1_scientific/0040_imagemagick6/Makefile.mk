@@ -2,10 +2,10 @@ include ../../../adm/root.mk
 include $(MFEXT_HOME)/share/package.mk
 
 export NAME=ImageMagick6
-export VERSION=6.9.13-40
+export VERSION=6.9.13-64
 export EXTENSION=tar.gz
 export CHECKTYPE=MD5
-export CHECKSUM=d185d1e49804198dc9aa8f38740f0898
+export CHECKSUM=6bebb4028e08160806e1f96d2181d747
 export ARCHIV=$(VERSION).$(EXTENSION)
 DESCRIPTION=\
 IMAGEMAGICK is a software suite to create, edit, compose, or convert images.
